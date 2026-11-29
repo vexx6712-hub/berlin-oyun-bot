@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tr_il_34",
+    "kategori": "tr_il",
+    "cevap": "İstanbul",
+    "alternatifler": [
+      "istanbul",
+      "Istanbul"
+    ],
+    "ipuclari": [
+      "Marmara Bölgesi - 8 harfli.",
+      "İki kıtada yer alan, Boğaz ve Ayasofya ile ünlü Türkiye'nin en kalabalık metropolü.",
+      "Plaka kodu: 34 | İlk harf: İ _ _ _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_6",
+    "kategori": "tr_il",
+    "cevap": "Ankara",
+    "alternatifler": [
+      "ankara"
+    ],
+    "ipuclari": [
+      "İç Anadolu Bölgesi - 6 harfli.",
+      "Anıtkabir ve TBMM'nin bulunduğu Türkiye Cumhuriyeti'nin başkenti.",
+      "Plaka kodu: 06 | İlk harf: A _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_35",
+    "kategori": "tr_il",
+    "cevap": "İzmir",
+    "alternatifler": [
+      "izmir",
+      "Izmir"
+    ],
+    "ipuclari": [
+      "Ege Bölgesi - 5 harfli.",
+      "Saat Kulesi, Kordon ve boyozu ile ünlü Ege'nin incisi.",
+      "Plaka kodu: 35 | İlk harf: İ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_7",
+    "kategori": "tr_il",
+    "cevap": "Antalya",
+    "alternatifler": [
+      "antalya"
+    ],
+    "ipuclari": [
+      "Akdeniz Bölgesi - 7 harfli.",
+      "Dünyaca ünlü plajları, Kaleiçi ve Düden Şelalesi ile turizmin başkenti.",
+      "Plaka kodu: 07 | İlk harf: A _ _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_16",
+    "kategori": "tr_il",
+    "cevap": "Bursa",
+    "alternatifler": [
+      "bursa"
+    ],
+    "ipuclari": [
+      "Marmara Bölgesi - 5 harfli.",
+      "Uludağ, İskender Kebabı ve yeşil türbesi ile meşhur Osmanlı'nın ilk başkentlerinden.",
+      "Plaka kodu: 16 | İlk harf: B _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_1",
+    "kategori": "tr_il",
+    "cevap": "Adana",
+    "alternatifler": [
+      "adana"
+    ],
+    "ipuclari": [
+      "Akdeniz Bölgesi - 5 harfli.",
+      "Kebabı, Taş Köprüsü ve pamuğu ile ünlü Çukurova şehri.",
+      "Plaka kodu: 01 | İlk harf: A _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_21",
+    "kategori": "tr_il",
+    "cevap": "Diyarbakır",
+    "alternatifler": [
+      "diyarbakir"
+    ],
+    "ipuclari": [
+      "Güneydoğu Anadolu Bölgesi - 10 harfli.",
+      "Tarihi surları, Hevsel Bahçeleri ve karpuzu ile meşhur kadim şehir.",
+      "Plaka kodu: 21 | İlk harf: D _ _ _ _ _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_27",
+    "kategori": "tr_il",
+    "cevap": "Gaziantep",
+    "alternatifler": [
+      "gaziantep",
+      "antep"
+    ],
+    "ipuclari": [
+      "Güneydoğu Anadolu Bölgesi - 9 harfli.",
+      "Baklavası, Zeugma Müzesi ve zengin mutfağı ile UNESCO tescilli gastronomi şehri.",
+      "Plaka kodu: 27 | İlk harf: G _ _ _ _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_42",
+    "kategori": "tr_il",
+    "cevap": "Konya",
+    "alternatifler": [
+      "konya"
+    ],
+    "ipuclari": [
+      "İç Anadolu Bölgesi - 5 harfli.",
+      "Mevlana Türbesi, etli ekmeği ve yüzölçümü en büyük Türkiye şehri.",
+      "Plaka kodu: 42 | İlk harf: K _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_61",
+    "kategori": "tr_il",
+    "cevap": "Trabzon",
+    "alternatifler": [
+      "trabzon"
+    ],
+    "ipuclari": [
+      "Karadeniz Bölgesi - 7 harfli.",
+      "Sümela Manastırı, Uzungöl ve hamsisi ile ünlü Karadeniz liman kenti.",
+      "Plaka kodu: 61 | İlk harf: T _ _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "tr_il_22",
+    "kategori": "tr_il",
+    "cevap": "Edirne",
+    "alternatifler": [
+      "edirne"
+    ],
+    "ipuclari": [
+      "Marmara Bölgesi - 6 harfli.",
+      "Selimiye Camii, ciğeri ve Kırkpınar güreşleri ile meşhur sınır şehri.",
+      "Plaka kodu: 22 | İlk harf: E _ _ _ _ _"
+    ]
+  },
+  {
+    "id": "dunya_almanya",
+    "kategori": "dunya",
+    "cevap": "Almanya",
+    "alternatifler": [
+      "almanya",
+      "germany"
+    ],
+    "ipuclari": [
+      "Avrupa kıtası - 7 harfli.",
+      "Başkenti Berlin olan, otomotiv devi Avrupa ülkesi.",
+      "İlk harf: A | Bayrağı: Siyah, Kırmızı, Sarı"
+    ]
+  },
+  {
+    "id": "dunya_fransa",
+    "kategori": "dunya",
+    "cevap": "Fransa",
+    "alternatifler": [
+      "fransa",
+      "france"
+    ],
+    "ipuclari": [
+      "Avrupa kıtası - 6 harfli.",
+      "Eyfel Kulesi ve Louvre Müzesi'ne ev sahipliği yapan ülke. Başkenti Paris.",
+      "İlk harf: F | Bayrağı: Mavi, Beyaz, Kırmızı"
+    ]
+  },
+  {
+    "id": "dunya_italya",
+    "kategori": "dunya",
+    "cevap": "İtalya",
+    "alternatifler": [
+      "italya",
+      "italy"
+    ],
+    "ipuclari": [
+      "Güney Avrupa - 6 harfli.",
+      "Çizme şeklindeki coğrafyası, pizzası ve Kolezyum'u ile ünlü ülke. Başkenti Roma.",
+      "İlk harf: İ | Bayrağı: Yeşil, Beyaz, Kırmızı"
+    ]
+  },
+  {
+    "id": "dunya_japonya",
+    "kategori": "dunya",
+    "cevap": "Japonya",
+    "alternatifler": [
+      "japonya",
+      "japan"
+    ],
+    "ipuclari": [
+      "Doğu Asya - 7 harfli.",
+      "Güneşin doğduğu ülke; suşi, anime ve Fuji Dağı ile meşhur ada ülkesi. Başkenti Tokyo.",
+      "İlk harf: J | Bayrağında beyaz zemin üzerinde kırmızı daire vardır."
+    ]
+  },
+  {
+    "id": "dunya_brezilya",
+    "kategori": "dunya",
+    "cevap": "Brezilya",
+    "alternatifler": [
+      "brezilya",
+      "brazil"
+    ],
+    "ipuclari": [
+      "Güney Amerika - 8 harfli.",
+      "Amazon yağmur ormanları, samba festivali ve Kurtarıcı İsa heykeli ile ünlü ülke.",
+      "İlk harf: B | Başkenti Brasilia"
+    ]
+  },
+  {
+    "id": "dunya_ispanya",
+    "kategori": "dunya",
+    "cevap": "İspanya",
+    "alternatifler": [
+      "ispanya",
+      "spain"
+    ],
+    "ipuclari": [
+      "İber Yarımadası - 7 harfli.",
+      "Flamenko dansı, boğa güreşleri ve Sagrada Familia ile ünlü ülke. Başkenti Madrid.",
+      "İlk harf: İ | Bayrağı: Kırmızı, Sarı, Kırmızı"
+    ]
+  },
+  {
+    "id": "dunya_rusya",
+    "kategori": "dunya",
+    "cevap": "Rusya",
+    "alternatifler": [
+      "rusya",
+      "russia"
+    ],
+    "ipuclari": [
+      "Avrasya - 5 harfli.",
+      "Yüzölçümü bakımından dünyanın en büyük ülkesi. Başkenti Moskova.",
+      "İlk harf: R | Kızıl Meydan ve Kremlin Sarayı"
+    ]
+  },
+  {
+    "id": "dunya_misir",
+    "kategori": "dunya",
+    "cevap": "Mısır",
+    "alternatifler": [
+      "misir",
+      "egypt"
+    ],
+    "ipuclari": [
+      "Kuzey Afrika - 5 harfli.",
+      "Nil Nehri, Giza Piramitleri ve Firavunları ile ünlü tarihi medeniyet. Başkenti Kahire.",
+      "İlk harf: M | Piramitler diyarı"
+    ]
+  },
+  {
+    "id": "dunya_gurcistan",
+    "kategori": "dunya",
+    "cevap": "Gürcistan",
+    "alternatifler": [
+      "gurcistan",
+      "georgia"
+    ],
+    "ipuclari": [
+      "Kafkasya - 9 harfli.",
+      "Türkiye'nin kuzeydoğu komşusu. Başkenti Tiflis olan ülke.",
+      "İlk harf: G | Bayrağında 5 kırmızı haç bulunur."
+    ]
+  }
+]
